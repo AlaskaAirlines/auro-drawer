@@ -107,6 +107,7 @@ export class AuroDrawer extends AuroFloater {
        */
       fullscreenBreakpoint: {
         type: String,
+        attribute: "fullscreenbreakpoint",
         reflect: true,
       },
 
@@ -134,6 +135,7 @@ export class AuroDrawer extends AuroFloater {
        */
       onDark: {
         type: Boolean,
+        attribute: "ondark",
         carryDown: true,
         reflect: true,
       },

@@ -62,7 +62,6 @@ export class AuroFloater extends LitElement {
       /**
        * @private
        * Sets state of drawer to open.
-       * @default false
        */
       isPopoverVisible: {
         attribute: "open",

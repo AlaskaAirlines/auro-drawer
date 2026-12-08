@@ -60,8 +60,7 @@ export class AuroFloater extends LitElement {
   static get properties() {
     return {
       /**
-       * @private
-       * Sets state of drawer to open.
+       * Opens the drawer. Remove the `open` attribute or set the property to `false` to close it.
        */
       isPopoverVisible: {
         attribute: "open",
@@ -77,6 +76,18 @@ export class AuroFloater extends LitElement {
         attribute: false,
       },
     };
+  }
+
+  /**
+   * Opens the drawer when set to `true` and closes it when set to `false`. Reads as `true` while the drawer is open.
+   * @type {boolean}
+   */
+  get open() {
+    return this.isPopoverVisible;
+  }
+
+  set open(value) {
+    this.isPopoverVisible = Boolean(value);
   }
 
   /**

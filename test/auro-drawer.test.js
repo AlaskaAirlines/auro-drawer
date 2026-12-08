@@ -481,6 +481,23 @@ function runFullTest(mobileView) {
         expect(el.hasAttribute("open")).to.be.true;
       });
 
+      it("should open and close when the open property is set", async () => {
+        const el = await fixture(html`<auro-drawer></auro-drawer>`);
+        expect(el.open).to.not.be.ok;
+
+        el.open = true;
+        await elementUpdated(el);
+
+        expect(el.hasAttribute("open")).to.be.true;
+        expect(el.open).to.be.true;
+
+        el.open = false;
+        await elementUpdated(el);
+
+        expect(el.hasAttribute("open")).to.be.false;
+        expect(el.open).to.be.false;
+      });
+
       it("should not throw when open is set to false while already closed", async () => {
         const el = await fixture(html`
           <auro-drawer>

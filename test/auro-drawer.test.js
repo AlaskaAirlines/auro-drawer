@@ -483,7 +483,7 @@ function runFullTest(mobileView) {
 
       it("should open and close when the open property is set", async () => {
         const el = await fixture(html`<auro-drawer></auro-drawer>`);
-        expect(el.open).to.not.be.ok;
+        expect(el.open).to.be.false;
 
         el.open = true;
         await elementUpdated(el);

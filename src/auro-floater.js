@@ -83,7 +83,7 @@ export class AuroFloater extends LitElement {
    * @type {boolean}
    */
   get open() {
-    return this.isPopoverVisible;
+    return Boolean(this.isPopoverVisible);
   }
 
   set open(value) {

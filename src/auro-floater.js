@@ -61,6 +61,7 @@ export class AuroFloater extends LitElement {
     return {
       /**
        * Opens the drawer. To close it, remove the `open` attribute. In JavaScript, use the `open` property instead.
+       * @category behavior
        */
       isPopoverVisible: {
         attribute: "open",

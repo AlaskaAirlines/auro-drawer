@@ -35,6 +35,8 @@ If you give the drawer a dark background, the close button can be hard to see. S
 
 </auro-accordion>
 
+<a id="fullscreenBreakpoint"></a>
+
 ### Fullscreen breakpoint
 
 Set `fullscreenBreakpoint` to `xs`, `sm`, `md`, or `lg` to make the drawer fill the screen at that screen width and smaller. The default is `sm`.

@@ -23,18 +23,18 @@ A panel that slides in from an edge of the screen to show content or actions wit
 
 ### Properties and attributes
 
-| Properties            | Attributes              | Modifiers | Type                                   | Default   | Description                                                                                                                                                                                                                                            |
-| --------------------- | ----------------------- | --------- | -------------------------------------- | --------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| closeButtonAppearance | close-button-appearance |           | `default` \| `inverse`                 | `default` | Sets the color of the close button. Use `inverse` for a light button on a dark drawer background.                                                                                                                                                      |
-| fullscreenBreakpoint  | fullscreenbreakpoint    |           | `lg` \| `md` \| `sm` \| `xs`           | `sm`      | Sets the screen width at and below which the drawer fills the screen. Use `xs`, `sm`, `md`, or `lg`: the larger the breakpoint, the more screen sizes show a fullscreen drawer.                                                                        |
-| isPopoverVisible      | open                    |           | boolean                                |           | Opens the drawer. To close it, remove the `open` attribute. In JavaScript, use the `open` property instead.                                                                                                                                            |
-| modal                 | modal                   |           | boolean                                |           | Makes the drawer a modal that people must act on to dismiss. A modal drawer has no close button, and pressing Escape or clicking outside it doesn't close it, so add a button that closes it to the `footer` slot.                                     |
-| nested                | nested                  |           | boolean                                |           | Opens the drawer inside its parent container instead of over the whole page.                                                                                                                                                                           |
-| open                  |                         |           | boolean                                |           | Opens the drawer. To close it, set the property to `false`. Reads as `true` while the drawer is open.                                                                                                                                                  |
-| placement             | placement               |           | `right` \| `left` \| `top` \| `bottom` | `right`   | Sets the edge of the screen the drawer slides in from. Use `right` (the default) or `left` for a side panel that fills the screen's height, and `top` or `bottom` for a panel that spans the full width.                                               |
-| size                  | size                    |           | `sm` \| `md` \| `lg`                   | `lg`      | Sets how large the drawer is: its width for `left` and `right` placements, or its height for `top` and `bottom` placements. `sm` is the smallest, `md` is in the middle, and `lg` is the largest.                                                      |
-| unformatted           | unformatted             |           | boolean                                |           | Removes the drawer's padding, header, footer, and close button so your content fills the drawer edge to edge. Because the `header`, `footer`, and `close` slots aren't shown, add your own heading, and add a way to close the drawer if it's `modal`. |
-| onDark                | ondark                  |           | boolean                                |           | Deprecated: Use `closeButtonAppearance="inverse"` instead.<br>Makes the close button light for use on dark backgrounds.                                                                                                                                |
+| Properties            | Attributes              | Modifiers | Type                                   | Default   | Category | Description                                                                                                                                                                                                                                            |
+| --------------------- | ----------------------- | --------- | -------------------------------------- | --------- | -------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| closeButtonAppearance | close-button-appearance |           | `default` \| `inverse`                 | `default` | ui       | Sets the color of the close button. Use `inverse` for a light button on a dark drawer background.                                                                                                                                                      |
+| fullscreenBreakpoint  | fullscreenbreakpoint    |           | `lg` \| `md` \| `sm` \| `xs`           | `sm`      | ui       | Sets the screen width at and below which the drawer fills the screen. Use `xs`, `sm`, `md`, or `lg`: the larger the breakpoint, the more screen sizes show a fullscreen drawer.                                                                        |
+| nested                | nested                  |           | boolean                                |           | ui       | Opens the drawer inside its parent container instead of over the whole page.                                                                                                                                                                           |
+| placement             | placement               |           | `right` \| `left` \| `top` \| `bottom` | `right`   | ui       | Sets the edge of the screen the drawer slides in from. Use `right` (the default) or `left` for a side panel that fills the screen's height, and `top` or `bottom` for a panel that spans the full width.                                               |
+| size                  | size                    |           | `sm` \| `md` \| `lg`                   | `lg`      | ui       | Sets how large the drawer is: its width for `left` and `right` placements, or its height for `top` and `bottom` placements. `sm` is the smallest, `md` is in the middle, and `lg` is the largest.                                                      |
+| unformatted           | unformatted             |           | boolean                                |           | ui       | Removes the drawer's padding, header, footer, and close button so your content fills the drawer edge to edge. Because the `header`, `footer`, and `close` slots aren't shown, add your own heading, and add a way to close the drawer if it's `modal`. |
+| onDark                | ondark                  |           | boolean                                |           | ui       | Deprecated: Use `closeButtonAppearance="inverse"` instead.<br>Makes the close button light for use on dark backgrounds.                                                                                                                                |
+| isPopoverVisible      | open                    |           | boolean                                |           | behavior | Opens the drawer. To close it, remove the `open` attribute. In JavaScript, use the `open` property instead.                                                                                                                                            |
+| modal                 | modal                   |           | boolean                                |           | behavior | Makes the drawer a modal that people must act on to dismiss. A modal drawer has no close button, and pressing Escape or clicking outside it doesn't close it, so add a button that closes it to the `footer` slot.                                     |
+| open                  |                         |           | boolean                                |           | behavior | Opens the drawer. To close it, set the property to `false`. Reads as `true` while the drawer is open.                                                                                                                                                  |
 
 ### Methods
 
@@ -52,14 +52,14 @@ A panel that slides in from an edge of the screen to show content or actions wit
 
 ### Slots
 
-| Name                   | Description                                                                                                                                    |
-| ---------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------- |
-| (default)              | The drawer's body content. Appears in the same place as the `content` slot.                                                                    |
-| ariaLabel.drawer.close | Text that screen readers announce for the close button, for example "Close filters". Defaults to "Close".                                      |
-| close                  | Content that replaces the close button. Clicking it closes the drawer. Not shown when `modal` or `unformatted` is set.                         |
-| content                | The drawer's body content. Appears after the default slot's content.                                                                           |
-| footer                 | Action buttons at the bottom of the drawer. Add a button that closes the drawer here when `modal` is set. Not shown when `unformatted` is set. |
-| header                 | The heading text at the top of the drawer. Screen readers also announce it as the drawer's name. Not shown when `unformatted` is set.          |
+| Name                   | Category | Description                                                                                                                                    |
+| ---------------------- | -------- | ---------------------------------------------------------------------------------------------------------------------------------------------- |
+| (default)              | ui       | The drawer's body content. Appears in the same place as the `content` slot.                                                                    |
+| close                  | ui       | Content that replaces the close button. Clicking it closes the drawer. Not shown when `modal` or `unformatted` is set.                         |
+| content                | ui       | The drawer's body content. Appears after the default slot's content.                                                                           |
+| footer                 | ui       | Action buttons at the bottom of the drawer. Add a button that closes the drawer here when `modal` is set. Not shown when `unformatted` is set. |
+| header                 | ui       | The heading text at the top of the drawer. Screen readers also announce it as the drawer's name. Not shown when `unformatted` is set.          |
+| ariaLabel.drawer.close | a11y     | Text that screen readers announce for the close button, for example "Close filters". Defaults to "Close".                                      |
 
 ### CSS shadow parts
 
@@ -83,6 +83,8 @@ A panel that slides in from an edge of the screen to show content or actions wit
 | --ds-auro-drawer-container-color  | Background color of the drawer panel.                                                                                                                                          |
 | --ds-auro-drawer-text-color       | Color of the text inside the drawer.                                                                                                                                           |
 <!-- AURO-GENERATED-CONTENT:END -->
+<!-- AURO-GENERATED-CONTENT:START (FILE:src=./../docs/pages/examples.md) -->
+<!-- The below content is automatically added from ./../docs/pages/examples.md -->
 
 ## Basic
 
@@ -115,7 +117,6 @@ A panel that slides in from an edge of the screen to show content or actions wit
 <span slot="trigger">See code</span>
 <!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/basic.html) -->
 <!-- The below code snippet is automatically added from ./../apiExamples/basic.html -->
-
 <pre class="language-html"><code class="language-html">&lt;div&gt;
   &lt;auro-button id="openBasic"&gt;Open default drawer&lt;/auro-button&gt;
 &lt;/div&gt;
@@ -148,12 +149,13 @@ If you give the drawer a dark background, the close button can be hard to see. S
 <div class="exampleWrapper">
 <!-- AURO-GENERATED-CONTENT:START (FILE:src=./../apiExamples/close-button-appearance.html) -->
 <!-- The below content is automatically added from ./../apiExamples/close-button-appearance.html -->
+
 <style>
-    #inverseCloseButtonAppearance ::part(drawer-wrapper) {
-      background: black;
-      --ds-auro-drawer-text-color: white;
-      width: 50%;
-    }
+  #inverseCloseButtonAppearance ::part(drawer-wrapper) {
+    background: black;
+    --ds-auro-drawer-text-color: white;
+    width: 50%;
+  }
 </style>
 <div>
 <auro-button id="openInverseCloseButtonAppearance">Open drawer with inverse close button</auro-button>
@@ -170,23 +172,23 @@ If you give the drawer a dark background, the close button can be hard to see. S
 <auro-radio-group appearance="inverse">
 <span slot="legend">Payment method</span>
 <auro-radio
-            id="basicGroupRadio1"
-            label="Credit or debit card"
-            name="creditordebit"
-            value="credit"
-          ></auro-radio>
+          id="basicGroupRadio1"
+          label="Credit or debit card"
+          name="creditordebit"
+          value="credit"
+        ></auro-radio>
 <auro-radio
-            id="basicGroupRadio2"
-            label="Apple Pay"
-            name="applePay"
-            value="applePay"
-          ></auro-radio>
+          id="basicGroupRadio2"
+          label="Apple Pay"
+          name="applePay"
+          value="applePay"
+        ></auro-radio>
 <auro-radio
-            id="basicGroupRadio3"
-            label="Alaska Airlines Commercial Account"
-            name="alaskaCommercial"
-            value="alaskaCommercial"
-          ></auro-radio>
+          id="basicGroupRadio3"
+          label="Alaska Airlines Commercial Account"
+          name="alaskaCommercial"
+          value="alaskaCommercial"
+        ></auro-radio>
 </auro-radio-group>
 <auro-input placeholder="John Doe" bordered required appearance="inverse">
 <span slot="label">Full name</span>
@@ -199,17 +201,17 @@ If you give the drawer a dark background, the close button can be hard to see. S
 <auro-checkbox-group appearance="inverse">
 <span slot="legend">Baggage options</span>
 <auro-checkbox value="value1" name="basic" id="checkbox-basic1"
-            >Checkbox option</auro-checkbox
-          >
+          >Checkbox option</auro-checkbox
+        >
 <auro-checkbox value="value2" name="basic" id="checkbox-basic2" checked
-            >Checkbox option</auro-checkbox
-          >
+          >Checkbox option</auro-checkbox
+        >
 <auro-checkbox value="value3" name="basic" id="checkbox-basic3"
-            >Checkbox option</auro-checkbox
-          >
+          >Checkbox option</auro-checkbox
+        >
 <auro-checkbox value="value4" name="basic" id="checkbox-basic4"
-            >Checkbox option</auro-checkbox
-          >
+          >Checkbox option</auro-checkbox
+        >
 </auro-checkbox-group>
 <ul>
 <li>Camembert de normandie stinking bishop bavarian bergkase</li>
@@ -235,8 +237,7 @@ If you give the drawer a dark background, the close button can be hard to see. S
 <span slot="trigger">See code</span>
 <!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/close-button-appearance.html) -->
 <!-- The below code snippet is automatically added from ./../apiExamples/close-button-appearance.html -->
-
-<pre class="language-html"><code class="language-html">&lt;style&gt;
+<pre class="language-html"><code class="language-html">&#10;&lt;style&gt;
   #inverseCloseButtonAppearance ::part(drawer-wrapper) {
     background: black;
     --ds-auro-drawer-text-color: white;
@@ -319,6 +320,7 @@ If you give the drawer a dark background, the close button can be hard to see. S
 &lt;/auro-drawer&gt;</code></pre>
 <!-- AURO-GENERATED-CONTENT:END -->
 </auro-accordion>
+<a id="fullscreenBreakpoint"></a>
 
 ### Fullscreen breakpoint
 
@@ -345,7 +347,7 @@ Set `fullscreenBreakpoint` to `xs`, `sm`, `md`, or `lg` to make the drawer fill 
 </div>
 <div slot="footer">
 <auro-button id="closeSmLg">
-        I understand
+      I understand
 <auro-icon category="interface" name="check-lg" appearance="inverse"></auro-icon>
 </auro-button>
 </div>
@@ -356,7 +358,6 @@ Set `fullscreenBreakpoint` to `xs`, `sm`, `md`, or `lg` to make the drawer fill 
 <span slot="trigger">See code</span>
 <!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/fullscreen-breakpoint.html) -->
 <!-- The below code snippet is automatically added from ./../apiExamples/fullscreen-breakpoint.html -->
-
 <pre class="language-html"><code class="language-html">&lt;div&gt;
   &lt;auro-button id="openSmLg"&gt;Open drawer&lt;/auro-button&gt;
 &lt;/div&gt;
@@ -460,7 +461,6 @@ A modal drawer has no close button, so include a button that closes it.
 <span slot="trigger">See code</span>
 <!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/modal.html) -->
 <!-- The below code snippet is automatically added from ./../apiExamples/modal.html -->
-
 <pre class="language-html"><code class="language-html">&lt;div&gt;
   &lt;auro-button id="openDefaultModal"&gt;Open default modal&lt;/auro-button&gt;
   &lt;auro-button id="openMediumModal"&gt;Open medium modal&lt;/auro-button&gt;
@@ -571,7 +571,6 @@ To open the drawer inside a container instead of over the whole page, set the `n
 <span slot="trigger">See code</span>
 <!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/nested.html) -->
 <!-- The below code snippet is automatically added from ./../apiExamples/nested.html -->
-
 <pre class="language-html"><code class="language-html">&lt;div&gt;
   &lt;auro-button id="openNested"&gt;Open nested drawer&lt;/auro-button&gt;
 &lt;/div&gt;
@@ -694,7 +693,6 @@ Set the edge the drawer slides in from with the `placement` attribute. The defau
 <span slot="trigger">See code</span>
 <!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/placement.html) -->
 <!-- The below code snippet is automatically added from ./../apiExamples/placement.html -->
-
 <pre class="language-html"><code class="language-html">&lt;div&gt;
   &lt;auro-button id="openDefaultSlide"&gt;Open default drawer&lt;/auro-button&gt;
   &lt;auro-button id="openLeftSlide"&gt;Open left drawer&lt;/auro-button&gt;
@@ -845,7 +843,6 @@ To make a drawer fill the screen on smaller screens, see <a href="#fullscreenBre
 <span slot="trigger">See code</span>
 <!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/size-options.html) -->
 <!-- The below code snippet is automatically added from ./../apiExamples/size-options.html -->
-
 <pre class="language-html"><code class="language-html">&lt;div&gt;
   &lt;auro-button id="openDefaultSize"&gt;Open default drawer&lt;/auro-button&gt;
   &lt;auro-button id="openMediumSize"&gt;Open medium drawer&lt;/auro-button&gt;
@@ -924,7 +921,7 @@ An unformatted drawer has no built-in heading, so add your own heading to the co
 <img style="display: block; width: 100%" src="https://blog.alaskaair.com/wp-content/uploads/2020/11/111-psp-blog-img-guide.jpg" alt="Alaska Airlines pride lights" />
 <div class="unformattedWrapper">
 <h1>This is a header</h1>
-        These are words that are slotted into the scope of the custom element.
+      These are words that are slotted into the scope of the custom element.
 <div>
 <auro-button variant="secondary" id="closeUnformatted">Close</auro-button>
 </div>
@@ -937,7 +934,6 @@ An unformatted drawer has no built-in heading, so add your own heading to the co
 <span slot="trigger">See code</span>
 <!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/unformatted.html) -->
 <!-- The below code snippet is automatically added from ./../apiExamples/unformatted.html -->
-
 <pre class="language-html"><code class="language-html">&lt;div&gt;
   &lt;auro-button id="openUnformatted"&gt;Open unformatted drawer&lt;/auro-button&gt;
 &lt;/div&gt;
@@ -984,7 +980,7 @@ Add text to the `ariaLabel.drawer.close` slot to change what screen readers anno
 </div>
 <div slot="footer">
 <auro-button id="closeAriaLabelSlotDrawer">
-        I understand
+      I understand
 <auro-icon category="interface" name="check-lg" appearance="inverse"></auro-icon>
 </auro-button>
 </div>
@@ -995,7 +991,6 @@ Add text to the `ariaLabel.drawer.close` slot to change what screen readers anno
 <span slot="trigger">See code</span>
 <!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/aria-label-slot.html) -->
 <!-- The below code snippet is automatically added from ./../apiExamples/aria-label-slot.html -->
-
 <pre class="language-html"><code class="language-html">&lt;div&gt;  
   &lt;auro-button id="openAriaLabelSlotDrawer"&gt;Open drawer&lt;/auro-button&gt;
 &lt;/div&gt;
@@ -1061,29 +1056,30 @@ To replace the close button with a different element, use the `close` slot.
 <div class="exampleWrapper">
 <!-- AURO-GENERATED-CONTENT:START (FILE:src=./../apiExamples/customizing.html) -->
 <!-- The below content is automatically added from ./../apiExamples/customizing.html -->
+
 <style>
-    #customizedDrawer ::part(drawer-header) {
-      display: none;
-    }
-    #customizedDrawer ::part(drawer-content) {
-      width: 90%;
-    }
-    #customizedDrawer ::part(close-button) {
-      transform: scale(2);
-    }
-    #customizedDrawer ::part(drawer-wrapper) {
-      background: linear-gradient(180deg, var(  --ds-advanced-color-accents-accent1) 50%, var(--ds-advanced-color-accents-accent1-muted) 100%);
-      width: 50%;
-    }
-    /* Migrate to the token approach: disable the legacy backdrop div first,
-       then style the native ::backdrop via CSS custom properties. */
-    #customizedDrawer::part(drawer-backdrop) {
-      display: none;
-    }
-    #customizedDrawer {
-      --auro-drawer-backdrop-background: rgba(255, 0, 0, 0.5);
-      --auro-drawer-backdrop-filter: blur(2px);
-    }
+  #customizedDrawer ::part(drawer-header) {
+    display: none;
+  }
+  #customizedDrawer ::part(drawer-content) {
+    width: 90%;
+  }
+  #customizedDrawer ::part(close-button) {
+    transform: scale(2);
+  }
+  #customizedDrawer ::part(drawer-wrapper) {
+    background: linear-gradient(180deg, var(  --ds-advanced-color-accents-accent1) 50%, var(--ds-advanced-color-accents-accent1-muted) 100%);
+    width: 50%;
+  }
+  /* Migrate to the token approach: disable the legacy backdrop div first,
+     then style the native ::backdrop via CSS custom properties. */
+  #customizedDrawer::part(drawer-backdrop) {
+    display: none;
+  }
+  #customizedDrawer {
+    --auro-drawer-backdrop-background: rgba(255, 0, 0, 0.5);
+    --auro-drawer-backdrop-filter: blur(2px);
+  }
 </style>
 <div>
 <auro-button id="openCustomized">Open customized drawer</auro-button>
@@ -1100,23 +1096,23 @@ To replace the close button with a different element, use the `close` slot.
 <auro-radio-group>
 <span slot="legend">Payment method</span>
 <auro-radio
-            id="basicGroupRadio1"
-            label="Credit or debit card"
-            name="creditordebit"
-            value="credit"
-          ></auro-radio>
+          id="basicGroupRadio1"
+          label="Credit or debit card"
+          name="creditordebit"
+          value="credit"
+        ></auro-radio>
 <auro-radio
-            id="basicGroupRadio2"
-            label="Apple Pay"
-            name="applePay"
-            value="applePay"
-          ></auro-radio>
+          id="basicGroupRadio2"
+          label="Apple Pay"
+          name="applePay"
+          value="applePay"
+        ></auro-radio>
 <auro-radio
-            id="basicGroupRadio3"
-            label="Alaska Airlines Commercial Account"
-            name="alaskaCommercial"
-            value="alaskaCommercial"
-          ></auro-radio>
+          id="basicGroupRadio3"
+          label="Alaska Airlines Commercial Account"
+          name="alaskaCommercial"
+          value="alaskaCommercial"
+        ></auro-radio>
 </auro-radio-group>
 <auro-input placeholder="John Doe" bordered required>
 <span slot="label">Full name</span>
@@ -1129,17 +1125,17 @@ To replace the close button with a different element, use the `close` slot.
 <auro-checkbox-group>
 <span slot="legend">Baggage options</span>
 <auro-checkbox value="value1" name="basic" id="checkbox-basic1"
-            >Checkbox option</auro-checkbox
-          >
+          >Checkbox option</auro-checkbox
+        >
 <auro-checkbox value="value2" name="basic" id="checkbox-basic2" checked
-            >Checkbox option</auro-checkbox
-          >
+          >Checkbox option</auro-checkbox
+        >
 <auro-checkbox value="value3" name="basic" id="checkbox-basic3"
-            >Checkbox option</auro-checkbox
-          >
+          >Checkbox option</auro-checkbox
+        >
 <auro-checkbox value="value4" name="basic" id="checkbox-basic4"
-            >Checkbox option</auro-checkbox
-          >
+          >Checkbox option</auro-checkbox
+        >
 </auro-checkbox-group>
 <ul>
 <li>Camembert de normandie stinking bishop bavarian bergkase</li>
@@ -1165,8 +1161,7 @@ To replace the close button with a different element, use the `close` slot.
 <span slot="trigger">See code</span>
 <!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/customizing.html) -->
 <!-- The below code snippet is automatically added from ./../apiExamples/customizing.html -->
-
-<pre class="language-html"><code class="language-html">&lt;style&gt;
+<pre class="language-html"><code class="language-html">&#10;&lt;style&gt;
   #customizedDrawer ::part(drawer-header) {
     display: none;
   }
@@ -1283,13 +1278,13 @@ Shows a popover and a combobox inside a drawer, creating a stack of layered comp
 <span slot="header">Small drawer</span>
 <div slot="content">
 <p>
-        When traveling on Alaska Airlines flights, Alaska Airlines checked baggage fees may apply. See <auro-hyperlink href="https://www.alaskaair.com/bagrules" target="_blank">alaskaair.com/bagrules</auro-hyperlink> for our rules. For itineraries that include other airlines, their checked baggage fees may apply, as displayed on their websites.
+      When traveling on Alaska Airlines flights, Alaska Airlines checked baggage fees may apply. See <auro-hyperlink href="https://www.alaskaair.com/bagrules" target="_blank">alaskaair.com/bagrules</auro-hyperlink> for our rules. For itineraries that include other airlines, their checked baggage fees may apply, as displayed on their websites.
 </p>
 <p>
-        Baggage rules and fees will be based on the specific itinerary chosen. The applicable first and second bag fees will be displayed after you have added flights to the cart.
+      Baggage rules and fees will be based on the specific itinerary chosen. The applicable first and second bag fees will be displayed after you have added flights to the cart.
 </p>
 <auro-header level="3" display="500">
-        Before checking your bags, remember to:
+      Before checking your bags, remember to:
 </auro-header>
 <auro-popover>
 <div class="content">
@@ -1316,7 +1311,7 @@ Shows a popover and a combobox inside a drawer, creating a stack of layered comp
 </div>
 <div slot="footer">
 <auro-button id="closePopAndDrop">
-        I understand
+      I understand
 <auro-icon category="interface" name="check-lg" appearance="inverse"></auro-icon>
 </auro-button>
 </div>
@@ -1327,7 +1322,6 @@ Shows a popover and a combobox inside a drawer, creating a stack of layered comp
 <span slot="trigger">See code</span>
 <!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/popover-and-dropdown.html) -->
 <!-- The below code snippet is automatically added from ./../apiExamples/popover-and-dropdown.html -->
-
 <pre class="language-html"><code class="language-html">&lt;div&gt;
   &lt;auro-button id="openPopAndDrop"&gt;Open drawer with popover&lt;/auro-button&gt;
 &lt;/div&gt;
@@ -1382,11 +1376,11 @@ Restyle the component by changing the values of the following tokens.
 
 <!-- AURO-GENERATED-CONTENT:START (CODE:src=./../src/styles/drawerContentTokens.scss) -->
 <!-- The below code snippet is automatically added from ./../src/styles/drawerContentTokens.scss -->
-
 <pre class="language-scss"><code class="language-scss">@use "@aurodesignsystem/design-tokens/dist/legacy/auro-classic/SCSSVariables" as vac;
 @use "@aurodesignsystem/design-tokens/dist/themes/alaska/SCSSVariables--alaska" as v;
 &#10;:host {
   --_container-color-default: var(--ds-basic-color-surface-default, #{v.$ds-basic-color-surface-default});
   --_text-color-default: var(--ds-basic-color-texticon-default, #{v.$ds-basic-color-texticon-default});
 }</code></pre>
+<!-- AURO-GENERATED-CONTENT:END -->
 <!-- AURO-GENERATED-CONTENT:END -->

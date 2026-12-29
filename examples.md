@@ -84,19 +84,19 @@ If you give the drawer a dark background, the close button can be hard to see. S
 <auro-radio-group appearance="inverse">
 <span slot="legend">Payment method</span>
 <auro-radio
-            id="basicGroupRadio1"
+            id="inverseGroupRadio1"
             label="Credit or debit card"
             name="creditordebit"
             value="credit"
           ></auro-radio>
 <auro-radio
-            id="basicGroupRadio2"
+            id="inverseGroupRadio2"
             label="Apple Pay"
             name="applePay"
             value="applePay"
           ></auro-radio>
 <auro-radio
-            id="basicGroupRadio3"
+            id="inverseGroupRadio3"
             label="Alaska Airlines Commercial Account"
             name="alaskaCommercial"
             value="alaskaCommercial"
@@ -112,16 +112,16 @@ If you give the drawer a dark background, the close button can be hard to see. S
 </ul>
 <auro-checkbox-group appearance="inverse">
 <span slot="legend">Baggage options</span>
-<auro-checkbox value="value1" name="basic" id="checkbox-basic1"
+<auro-checkbox value="value1" name="basic" id="checkbox-inverse1"
             >Checkbox option</auro-checkbox
           >
-<auro-checkbox value="value2" name="basic" id="checkbox-basic2" checked
+<auro-checkbox value="value2" name="basic" id="checkbox-inverse2" checked
             >Checkbox option</auro-checkbox
           >
-<auro-checkbox value="value3" name="basic" id="checkbox-basic3"
+<auro-checkbox value="value3" name="basic" id="checkbox-inverse3"
             >Checkbox option</auro-checkbox
           >
-<auro-checkbox value="value4" name="basic" id="checkbox-basic4"
+<auro-checkbox value="value4" name="basic" id="checkbox-inverse4"
             >Checkbox option</auro-checkbox
           >
 </auro-checkbox-group>
@@ -172,19 +172,19 @@ If you give the drawer a dark background, the close button can be hard to see. S
       &lt;auro-radio-group appearance="inverse"&gt;
         &lt;span slot="legend"&gt;Payment method&lt;/span&gt;
         &lt;auro-radio
-          id="basicGroupRadio1"
+          id="inverseGroupRadio1"
           label="Credit or debit card"
           name="creditordebit"
           value="credit"
         &gt;&lt;/auro-radio&gt;
         &lt;auro-radio
-          id="basicGroupRadio2"
+          id="inverseGroupRadio2"
           label="Apple Pay"
           name="applePay"
           value="applePay"
         &gt;&lt;/auro-radio&gt;
         &lt;auro-radio
-          id="basicGroupRadio3"
+          id="inverseGroupRadio3"
           label="Alaska Airlines Commercial Account"
           name="alaskaCommercial"
           value="alaskaCommercial"
@@ -200,16 +200,16 @@ If you give the drawer a dark background, the close button can be hard to see. S
     &lt;/ul&gt;
       &lt;auro-checkbox-group appearance="inverse"&gt;
         &lt;span slot="legend"&gt;Baggage options&lt;/span&gt;
-        &lt;auro-checkbox value="value1" name="basic" id="checkbox-basic1"
+        &lt;auro-checkbox value="value1" name="basic" id="checkbox-inverse1"
           &gt;Checkbox option&lt;/auro-checkbox
         &gt;
-        &lt;auro-checkbox value="value2" name="basic" id="checkbox-basic2" checked
+        &lt;auro-checkbox value="value2" name="basic" id="checkbox-inverse2" checked
           &gt;Checkbox option&lt;/auro-checkbox
         &gt;
-        &lt;auro-checkbox value="value3" name="basic" id="checkbox-basic3"
+        &lt;auro-checkbox value="value3" name="basic" id="checkbox-inverse3"
           &gt;Checkbox option&lt;/auro-checkbox
         &gt;
-        &lt;auro-checkbox value="value4" name="basic" id="checkbox-basic4"
+        &lt;auro-checkbox value="value4" name="basic" id="checkbox-inverse4"
           &gt;Checkbox option&lt;/auro-checkbox
         &gt;
       &lt;/auro-checkbox-group&gt;
@@ -1015,19 +1015,19 @@ To replace the close button with a different element, use the `close` slot.
 <auro-radio-group>
 <span slot="legend">Payment method</span>
 <auro-radio
-            id="basicGroupRadio1"
+            id="customizedGroupRadio1"
             label="Credit or debit card"
             name="creditordebit"
             value="credit"
           ></auro-radio>
 <auro-radio
-            id="basicGroupRadio2"
+            id="customizedGroupRadio2"
             label="Apple Pay"
             name="applePay"
             value="applePay"
           ></auro-radio>
 <auro-radio
-            id="basicGroupRadio3"
+            id="customizedGroupRadio3"
             label="Alaska Airlines Commercial Account"
             name="alaskaCommercial"
             value="alaskaCommercial"
@@ -1043,16 +1043,16 @@ To replace the close button with a different element, use the `close` slot.
 </ul>
 <auro-checkbox-group>
 <span slot="legend">Baggage options</span>
-<auro-checkbox value="value1" name="basic" id="checkbox-basic1"
+<auro-checkbox value="value1" name="basic" id="checkbox-customized1"
             >Checkbox option</auro-checkbox
           >
-<auro-checkbox value="value2" name="basic" id="checkbox-basic2" checked
+<auro-checkbox value="value2" name="basic" id="checkbox-customized2" checked
             >Checkbox option</auro-checkbox
           >
-<auro-checkbox value="value3" name="basic" id="checkbox-basic3"
+<auro-checkbox value="value3" name="basic" id="checkbox-customized3"
             >Checkbox option</auro-checkbox
           >
-<auro-checkbox value="value4" name="basic" id="checkbox-basic4"
+<auro-checkbox value="value4" name="basic" id="checkbox-customized4"
             >Checkbox option</auro-checkbox
           >
 </auro-checkbox-group>
@@ -1120,19 +1120,19 @@ To replace the close button with a different element, use the `close` slot.
       &lt;auro-radio-group&gt;
         &lt;span slot="legend"&gt;Payment method&lt;/span&gt;
         &lt;auro-radio
-          id="basicGroupRadio1"
+          id="customizedGroupRadio1"
           label="Credit or debit card"
           name="creditordebit"
           value="credit"
         &gt;&lt;/auro-radio&gt;
         &lt;auro-radio
-          id="basicGroupRadio2"
+          id="customizedGroupRadio2"
           label="Apple Pay"
           name="applePay"
           value="applePay"
         &gt;&lt;/auro-radio&gt;
         &lt;auro-radio
-          id="basicGroupRadio3"
+          id="customizedGroupRadio3"
           label="Alaska Airlines Commercial Account"
           name="alaskaCommercial"
           value="alaskaCommercial"
@@ -1148,16 +1148,16 @@ To replace the close button with a different element, use the `close` slot.
     &lt;/ul&gt;
       &lt;auro-checkbox-group&gt;
         &lt;span slot="legend"&gt;Baggage options&lt;/span&gt;
-        &lt;auro-checkbox value="value1" name="basic" id="checkbox-basic1"
+        &lt;auro-checkbox value="value1" name="basic" id="checkbox-customized1"
           &gt;Checkbox option&lt;/auro-checkbox
         &gt;
-        &lt;auro-checkbox value="value2" name="basic" id="checkbox-basic2" checked
+        &lt;auro-checkbox value="value2" name="basic" id="checkbox-customized2" checked
           &gt;Checkbox option&lt;/auro-checkbox
         &gt;
-        &lt;auro-checkbox value="value3" name="basic" id="checkbox-basic3"
+        &lt;auro-checkbox value="value3" name="basic" id="checkbox-customized3"
           &gt;Checkbox option&lt;/auro-checkbox
         &gt;
-        &lt;auro-checkbox value="value4" name="basic" id="checkbox-basic4"
+        &lt;auro-checkbox value="value4" name="basic" id="checkbox-customized4"
           &gt;Checkbox option&lt;/auro-checkbox
         &gt;
       &lt;/auro-checkbox-group&gt;
